@@ -1,4 +1,6 @@
-![logo](https://unmevents.unm.edu/site/library/event/coffee-and-code-5/)
+![code](https://calendarmedia.blob.core.windows.net/assets/3867334a-8bcc-4f44-9684-3fe63020ec24.png)
+
+## CodeCollege
 
 * [Home](https://github.com/CodeCollegeGroup/CodeCollege/wiki)
 ---
