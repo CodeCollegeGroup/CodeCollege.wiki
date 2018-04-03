@@ -5,7 +5,7 @@
 | **02/04/18** | Bruno Matias Casas | 0.1  | V.0 e V.1 |  
 
 ## V.1
-<img src="https://github.com/mendesiasmin/desenho/wiki/images/UseCase_Diagram1.png" width=800></img>
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram1.png" width=800></img>
 
 ## V.0
-<img src="https://github.com/mendesiasmin/desenho/wiki/images/UseCase_Diagram0.png" width=800></img>
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram0.png" width=800></img>
