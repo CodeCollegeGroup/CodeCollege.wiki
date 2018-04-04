@@ -40,5 +40,5 @@
   * [x] [UC32 - Ver notificações](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC32)
   * [x] [UC33 - Gerenciar usuários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC33)
   * [x] [UC34 - Moderar comentários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC34)
-  * [ ] [UC35 - Manter projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC35)
+  * [x] [UC35 - Moderar projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC35)
   * [X] [UC36 - Abrir projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC36)
