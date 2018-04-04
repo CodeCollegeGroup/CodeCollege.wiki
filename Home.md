@@ -14,4 +14,5 @@ O presente trabalho foi elaborado por alunos de Engenharia de Software da Univer
 |Iasmin Santos Mendes|mendesiasmin96@gmail.com|[@mendesiasmin](https://github.com/mendesiasmin)|
 |Ícaro Pires de Souza Aragão|icaropsa@gmail.com|[@icaropires](https://github.com/icaropires)|
 |João Robson Martins|joaorobsonmartins@gmail.com|[@joaorobson](https://github.com/joaorobson)|
+|Matheus Figueiredo Pimenta | ultra10vascaino@gmail.com |[@Matheusss03](https://github.com/Matheusss03)|
 |Vinicius Ferreira Bernardo de Lima|vfbdelima@gmail.com|[@ViniciusBernardo](https://github.com/ViniciusBernardo)|
