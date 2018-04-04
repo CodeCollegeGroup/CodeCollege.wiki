@@ -7,7 +7,7 @@
 
 **Contextualização**
   * [ ] [Rich Picture](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Pr%C3%A9-Rastreabilidade)
-
+  * [ ] [Léxicos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Lexicos)
 ---
 
 **Elicitação de Requisitos**
