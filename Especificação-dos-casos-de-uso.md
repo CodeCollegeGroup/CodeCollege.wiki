@@ -22,7 +22,7 @@
 	* [x] [UC14 - Visualizar Comentários por categoria](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC14)
 	* [x] [UC15 - Responder Comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC15)
 	* [x] [UC16 - Avaliar Comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC16)
-	* [x] [UC17 - Denunciar Comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC45)
+	* [x] [UC17 - Denunciar Comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC17)
   * [x] [UC18 - Deletar Comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC18)
   * [ ] [UC19 - Compartilhar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC19)
     * [x] [UC20 - Compartilhar link do projeto em Rede Social](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC20)
