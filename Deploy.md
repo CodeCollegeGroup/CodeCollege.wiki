@@ -1,4 +1,4 @@
-# Léxico
+## Léxico
 
 ### Histórico da Revisão
 
