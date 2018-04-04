@@ -35,7 +35,7 @@
     * [ ] [UC27 - Acessar meus projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC27)
     * [ ] [UC28 - Acessar projetos avaliados](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC28)
     * [x] [UC29 - Acessar meus comentários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC29)
-  * [ ] [UC30 - Configurar minha conta](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC30)
+  * [x] [UC30 - Configurar minha conta](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC30)
   * [ ] [UC31 - Configurar meu perfil](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC31)
   * [x] [UC32 - Voltar ao topo](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC32)
   * [x] [UC33 - Ver notificações](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC33)
