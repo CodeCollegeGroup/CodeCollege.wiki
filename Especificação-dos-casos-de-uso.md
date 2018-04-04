@@ -3,16 +3,16 @@
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
 | **02/04/18** | Bruno Matias Casas | 0.1  | Organização das UCs 01 - 36 |
-| **03/04/18** | Bruno Matias Casas | 0.1  | Especificação da UC08 a UC14 |    
+| **03/04/18** | Bruno Matias Casas | 0.2  | Especificação da UC08 a UC14 |    
+| **03/04/18** | Daniel Marques | 0.3  | Especificação da UC01 a UC07 e a UC37 |
 
-
-  * [ ] [UC01 - Fazer Cadastro](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC01)
-  * [ ] [UC02 - Fazer login](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC02)
-  * [ ] [UC03 - Deslogar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC03)
-  * [ ] [UC04 - Publicar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC04)
-  * [ ] [UC05 - Apagar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC05)
-  * [ ] [UC06 - Visualizar projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC06)
-  * [ ] [UC07 - Visualizar projetos por categorias](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC07)
+  * [X] [UC01 - Fazer Cadastro](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC01)
+  * [X] [UC02 - Fazer login](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC02)
+  * [X] [UC03 - Deslogar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC03)
+  * [X] [UC04 - Publicar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC04)
+  * [X] [UC05 - Apagar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC05)
+  * [X] [UC06 - Visualizar projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC06)
+  * [X] [UC07 - Visualizar projetos por categorias](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC07)
   * [x] [UC08 - Denunciar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC08)
   * [x] [UC09 - Avaliar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC09)
   * [x] [UC10 - Comentar projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC10)
@@ -42,4 +42,4 @@
   * [ ] [UC34 - Manter usuários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC34)
   * [ ] [UC35 - Manter comentários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC35)
   * [ ] [UC36 - Manter projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC36)
-  * [ ] [UC37 - Abrir projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC37)
+  * [X] [UC37 - Abrir projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC37)
