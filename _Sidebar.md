@@ -14,6 +14,14 @@
   * [ ] [Brainstorming](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Elicita%C3%A7%C3%A3o)
 
 ---
+
+**Gerenciamento de Equipe**
+  * [ ] [Plano de Gerenciamento de Risco]()
+  * [ ] [Plano de Gerenciamento de Qualidade]()
+  * [ ] [Plano de Gerenciamento de Custos]()
+  * [ ] [Plano de Gerenciamento de Prazo]()
+
+---
 **Modelagem**
   * [ ] [Diagrama de Casos de Uso](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-Casos-de-uso)
   * [ ] [Especificação dos Casos de Uso](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)
