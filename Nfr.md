@@ -8,4 +8,4 @@
 
 ### Lista de NFR's
 
-* [x] [NFR01 - Usabilidade](https://github.com/CodeCollegeGroup/CodeCollege/wiki/NFR01_Usabilidade.jpg)
+* [x] [NFR01 - Usabilidade](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/NFR01_Usabilidade.jpg)
