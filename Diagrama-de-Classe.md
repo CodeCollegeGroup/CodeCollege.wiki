@@ -9,10 +9,10 @@
 
 ## Diagrama de Classe
 
-[Versão 0.3](https://github.com/carlosaragon/Requisitos-9GAG-2-2017/wiki/imagens/DiagramaDeClasse-0.3.png)
+![Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.png)
 
 ### Versões Anteriores
 
-* [Versão 0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/imagens/DiagramaDeClasse-0.png)
-* [Versão 0.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/imagens/DiagramaDeClasse-0.1.png)
-* [Versão 0.2](https://github.com/CodeCollegeGroup/CodeCollege/wiki/imagens/DiagramaDeClasse-0.2.png)
+* [Versão 0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.png)
+* [Versão 0.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.1.png)
+* [Versão 0.2](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.2.png)
