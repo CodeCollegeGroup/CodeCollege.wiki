@@ -15,7 +15,8 @@
 
 ---
 
-**Gerenciamento de Equipe**
+**Gerenciamento de Equipe**\
+  * [ ] [Plano de Elicitação de Requisitos](/CodeCollegeGroup/CodeCollege/wiki/Plano_de_Elicitação_de_Requisitos)
   * [ ] [Plano de Gerenciamento de Risco](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Riscos)
   * [ ] [Plano de Gerenciamento de Qualidade](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Qualidade)
   * [ ] [Plano de Gerenciamento de Custos](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Custos)
