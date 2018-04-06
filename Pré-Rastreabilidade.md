@@ -16,3 +16,14 @@
 <img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/richpicture_joao.jpeg" width=800></img>
 <p align="right"> <i>Autor: João Robson</i></p>
 
+### Rich picture visão estudante
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/rich_picture_wallacy_braz.jpg" width=800></img>
+<p align="right"> <i>Autor: Francisco Wallacy C. Braz</i></p>
+
+### Rich picture contexto do sistema
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/rich_picture_carlos.jpg" width=800></img>
+<p align="right"> <i>Autor: Carlos Aragon </i></p>
+
+
+
+
