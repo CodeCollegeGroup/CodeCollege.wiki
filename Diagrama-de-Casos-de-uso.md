@@ -9,8 +9,6 @@
 ## V.2
 <img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram2.png" width=800></img>
 
-## V.1
-<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram1.png" width=800></img>
-
-## V.0
-<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram0.png" width=800></img>
+## Versões Anteriores
+* [V.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram1.png)
+* [V.0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram0.png)
