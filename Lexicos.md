@@ -15,4 +15,5 @@
 * [ ] [Uploud](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Uploud)
 * [ ] [Comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Comentário)
 * [ ] [Comentar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Comentar)
+* [ ] [Spam](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Spam)
 
