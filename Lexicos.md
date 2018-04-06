@@ -11,4 +11,5 @@
 * [ ] [Repositório](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Repositorio)
 * [ ] [Usuário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Usuario)
 * [ ] [Visitante](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Visitante)
+* [ ] [Avatar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Avatar)
 
