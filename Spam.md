@@ -1,4 +1,4 @@
-Autor: Bruno Matias Casas
+Autor: Bruno Matias
 
 | Nome: | Spam |
 |:-----:| ------ |
