@@ -9,10 +9,10 @@
 
 ## Diagrama de Classe
 
-![Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.png)
+![Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
 
 ### Versões Anteriores
 
-* [Versão 0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.png)
-* [Versão 0.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.1.png)
+* [Versão 0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.jpg)
+* [Versão 0.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.1.jpg)
 * [Versão 0.2](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.2.png)
