@@ -16,10 +16,10 @@
 ---
 
 **Gerenciamento de Equipe**
-  * [ ] [Plano de Gerenciamento de Risco]()
+  * [ ] [Plano de Gerenciamento de Risco](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Riscos)
   * [ ] [Plano de Gerenciamento de Qualidade]()
-  * [ ] [Plano de Gerenciamento de Custos]()
-  * [ ] [Plano de Gerenciamento de Prazo]()
+  * [ ] [Plano de Gerenciamento de Custos](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Custos)
+  * [ ] [Plano de Gerenciamento de Prazo](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Prazos)
 
 ---
 **Modelagem**
