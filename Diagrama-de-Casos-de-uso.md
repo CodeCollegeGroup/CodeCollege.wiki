@@ -1,14 +1,14 @@
 ## Histórico de Revisão
 
-| Data | Responsável | Versão | Mudança realizada |
-|:----:| ----------- |:------:| ----------------- |
-| **02/04/18** | Bruno Matias Casas | 0.1  | V.0 e V.1 |
-| **03/04/18** | Bruno Matias Casas | 0.2  | V.2 |  
-  
+|    Data    | Versão | Descrição | Autor |
+|:----------:|:------:|:---------:|:-----:|
+| 02/04/2018 | 1.0    | Criado V.1 | Bruno Matias Casas |
+| 02/04/2018 | 2.0    | Criado V.2 | Bruno Matias Casas |
+| 03/04/2018 | 3.0    | Criado V.3 | Bruno Matias Casas |
 
-## V.2
+## V.3
 <img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram2.png" width=800></img>
 
 ## Versões Anteriores
-* [V.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram1.png)
-* [V.0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram0.png)
+* [V.2](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram1.png)
+* [V.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram0.png)
