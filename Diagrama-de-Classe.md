@@ -7,9 +7,11 @@
 | **05/04/18** | Iasmin Mendes | 0.2  | Adição da Classe Abstrata Categoria  |
 | **05/04/18** | Iasmin Mendes | 0.3  | Adição do Atributo descrição em Categoria  |
 
-## Diagrama de Classe
+## Diagrama de Classe - Versão 0.3
 
 ![Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
+
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
 
 ### Versões Anteriores
 
