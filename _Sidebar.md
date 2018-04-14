@@ -12,6 +12,7 @@
 
 **Elicitação de Requisitos**
   * [ ] [Brainstorming](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Elicita%C3%A7%C3%A3o)
+  * [ ] [5W2H](https://github.com/CodeCollegeGroup/CodeCollege/wiki/5w2h)
 
 ---
 
