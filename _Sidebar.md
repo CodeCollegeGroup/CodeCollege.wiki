@@ -28,6 +28,7 @@
   * [ ] [Diagrama de Casos de Uso](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-Casos-de-uso)
   * [ ] [Especificação dos Casos de Uso](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)
   * [ ] [Diagrama de Classe](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-Classe)
+  * [ ] [Diagrama de Pacotes](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-pacotes)
   * [ ] [NFR](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Nfr)
 ---
 
