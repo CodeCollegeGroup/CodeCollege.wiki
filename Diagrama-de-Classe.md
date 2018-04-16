@@ -6,15 +6,17 @@
 | **05/04/18** | Iasmin Mendes | 0.1  | Adição dos atributos de cada classe e da classe Faculdade  |
 | **05/04/18** | Iasmin Mendes | 0.2  | Adição da Classe Abstrata Categoria  |
 | **05/04/18** | Iasmin Mendes | 0.3  | Adição do Atributo descrição em Categoria  |
+| **15/04/18** | Iasmin Mendes | 0.4  | Nomeação das Relações e adição das classes abstratas Denúncia e Avaliação.  |
 
 ## Diagrama de Classe - Versão 0.3
 
-![Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
+![Versão 0.4](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.4.jpg)
 
-[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.4.jpg)
 
 ### Versões Anteriores
 
 * [Versão 0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.jpg)
 * [Versão 0.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.1.jpg)
 * [Versão 0.2](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.2.png)
+* [Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
