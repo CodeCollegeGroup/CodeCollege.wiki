@@ -7,12 +7,12 @@
 
 **Contextualização**
   * [ ] [Rich Picture](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Pr%C3%A9-Rastreabilidade)
+  * [ ] [MapaMental](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Mapa-Mental)
   * [ ] [Léxicos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Lexicos)
 ---
 
 **Elicitação de Requisitos**
   * [ ] [Brainstorming](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Elicita%C3%A7%C3%A3o)
-  * [ ] [MapaMental](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Mapa-Mental)
   * [ ] [5W2H](https://github.com/CodeCollegeGroup/CodeCollege/wiki/5w2h)
 
 ---
