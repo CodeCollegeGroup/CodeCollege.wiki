@@ -9,7 +9,7 @@
 * [X] [CN03 - Publicar um Projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN03)
 * [X] [CN04 - Apagar uma publicação de projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN04)
 * [X] [CN05 - Visualizar Projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN05)
-* [ ] [CN06 - Abrir um Projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN06)
+* [X] [CN06 - Abrir um Projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN06)
 * [ ] [CN07 - Visualizar comentários de um projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN07)
 * [ ] [CN08 - Responder um comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN08)
 * [ ] [CN09 - Avaliar um comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN09)
