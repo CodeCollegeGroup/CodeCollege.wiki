@@ -1,3 +1,9 @@
+## Histórico de Revisão
+
+|    Data    | Versão | Descrição | Autor |
+|:----------:|:------:|:---------:|:-----:|
+| 02/04/2018 | 1.0    | V.1 | Bruno Matias Casas e Carlos Aragon|
+
 * [ ] [CN01 - Logar no CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cen%C3%A1rios/CN01)
 * [ ] [CN02 - Deslogar do CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cen%C3%A1rios/CN02)
 * [ ] [CN03 - Publicar um Projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cen%C3%A1rios/CN03)
