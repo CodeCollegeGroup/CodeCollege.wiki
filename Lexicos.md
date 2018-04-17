@@ -3,7 +3,7 @@
 |    Data    | Versão | Descrição | Autor |
 |:----------:|:------:|:---------:|:-----:|
 | 04/04/2018 | 0.1    | Deploy, Projeto, Repositório, Usuário e Visitante | Daniel Marques |
-| 04/04/2018 | 0.1    | Resto dos lexicos | Bruno Matias Casas, Carlos Aragon |
+| 04/04/2018 | 0.1    | Resto dos lexicos | Bruno Matias Casas |
 
 # Sumário de Léxicos
 
