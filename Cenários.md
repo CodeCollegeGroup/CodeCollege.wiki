@@ -2,7 +2,7 @@
 
 |    Data    | Versão | Descrição | Autor |
 |:----------:|:------:|:---------:|:-----:|
-| 17/04/2018 | 1.0    | V.1 | Bruno Matias Casas e Carlos Aragon|
+| 17/04/2018 | 1.0    | V.1 | Bruno Matias Casas |
 
 * [X] [CN01 - Logar no CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN01)
 * [X] [CN02 - Deslogar do CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN02)
