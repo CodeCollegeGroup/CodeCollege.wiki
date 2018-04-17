@@ -14,7 +14,7 @@
 * [X] [CN08 - Responder um comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN08)
 * [X] [CN09 - Avaliar um comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN09)
 * [X] [CN10 - Denunciar um comentário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN10)
-* [ ] [CN11 - Voltar ao topo da página](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN11)
+* [X] [CN11 - Voltar ao topo da página](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN11)
 * [ ] [CN12 - Pesquisar uma publicação](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN12)
 * [ ] [CN13 - Realizar cadastro no CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN13)
 * [ ] [CN14 - Gerenciar contas de usuários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN14)
