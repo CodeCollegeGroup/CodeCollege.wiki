@@ -28,3 +28,4 @@
 * [X] [Cadastrar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrar)
 * [X] [Google+](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Google+)
 * [X] [Url](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Url)
+* [X] [Rede Social](https://github.com/CodeCollegeGroup/CodeCollege/wiki/RedeSocial)
