@@ -39,6 +39,10 @@
   * [ ] [NFR](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Nfr)
 ---
 
+**Protótipos**
+  * [ ] [Protótipo de Alta Fidelidade](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Prototipagem)
+---
+
 **DevOps**
   * [ ] [Folha de Estilo](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Folha-de-estilo)
 ---
