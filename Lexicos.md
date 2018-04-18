@@ -24,5 +24,5 @@
 * [ ] [Deslogar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Deslogar)
 * [ ] [Cadastrado](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrado)
 * [ ] [Logado](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logado)
-* [ ] [Logar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logar)
+* [X] [Logar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logar)
 * [X] [Cadastrar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrar)
