@@ -25,12 +25,12 @@ Este documento utiliza uma série de percepções arquiteturais diferentes para 
 
 ### 2. Representação da Arquitetura
 
-O presente documento limit:se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema. Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e, finalmente, de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural.
+O presente documento limita-se a fornecer uma visão estrutural segundo a arquitetura que será utilizada pelo sistema. Nele, poderão ser visualizados os seguintes tipos de visões estruturais: A visão de caso de Uso, de Lógica, de Processo, de Implantação e, finalmente, de Implementação.  Além disso, buscará descrever as camadas segundo sua contextualização dentro da estrutura arquitetural.
 
 <p align="justify">A  arquitetura utilizada será o MTV, própria do Django e aderente ao MVC. De acordo com o Django Book, o Django segue o padrão MVC suficientemente para ser considerado um framework MVC. Além disso, utilizaremos o React.js, uma biblioteca JavaScript para construir interfaces, o que irá colaborar com a construção de componentes testáveis e conexos.
-	Funcionamento do MTV:
-O MTV separa o projeto estruturalmente em três partes:
-: Model: Template: View  
+	<br><br>Funcionamento do MTV:<br><br>
+O MTV separa o projeto estruturalmente em três partes:<br>
+<br>Model<br>Template<br>View  
 
 <img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/image1.png" width=800></img>
 <center> <strong>Imagem 1: </strong> Diagrama do funcionamento do MTV </center>
