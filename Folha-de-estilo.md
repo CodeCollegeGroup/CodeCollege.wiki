@@ -27,6 +27,6 @@ Como o Frontend da aplicação está sendo feito utilizando a biblioteca ReactJS
 
 ## Referências Bibliográficas
 
-[Documentação do Pylint](https://pylint.readthedocs.io/en/latest/)
-[Documentação do Flake8](http://flake8.pycqa.org/en/latest/)
+[Documentação do Pylint](https://pylint.readthedocs.io/en/latest/)<br/>
+[Documentação do Flake8](http://flake8.pycqa.org/en/latest/)<br/>
 [Documentação do Eslint](https://eslint.org/)
