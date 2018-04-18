@@ -26,6 +26,7 @@
 
 ---
 **Modelagem**
+  * [ ] [Documento de Arquitetura](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Documento-de-Arquitetura)
   * [ ] [Cenários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cenários)
   * [ ] [Diagrama de Casos de Uso](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-Casos-de-uso)
   * [ ] [Especificação dos Casos de Uso](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Especifica%C3%A7%C3%A3o-dos-casos-de-uso)
