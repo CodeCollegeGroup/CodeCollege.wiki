@@ -129,7 +129,7 @@ O visitante se caracteriza pelo individuo que não possui cadastro e somente tem
 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/image2.jpg" width=800></img>
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/image2.jpg" ></img>
 <center><strong>Imagem 4: </strong> Diagrama de pacotes </center>
 
 ### 6. Tamanho e Desempenho
