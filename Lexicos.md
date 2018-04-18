@@ -25,4 +25,4 @@
 * [ ] [Cadastrado](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrado)
 * [ ] [Logado](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logado)
 * [ ] [Logar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logar)
-* [ ] [Cadastrar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrar)
+* [X] [Cadastrar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrar)
