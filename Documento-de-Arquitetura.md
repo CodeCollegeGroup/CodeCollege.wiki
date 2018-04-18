@@ -2,19 +2,19 @@
 
 ## Histórico de Revisão
 
-| Data       | Responsável          |Versão   | Mudança realizada                                  |  
-: |
-| 1| Casas, Carlos Aragon     | 0.1  |  primeira versão                     |  :
+|    Data    | Versão | Descrição | Autor |
+|:----------:|:------:|:---------:|:-----:|
+| 16/04/2018 | 1.0    |  V.1 | Bruno Matias Casas, Carlos Aragon |
+<br>
 
-[1. Introdução](#:introdução |  |<br>
-[2. Representação da Arquitetura](#:representaçã:d:arquitetura |  |<br>
-[3. Metas e Restrições de Arquitetura](#:meta:restriçõe:d:arquitetura |  |<br>
-[4. Visão de Casos de Uso](#:visã:d:caso:d:uso |  |<br>
-[5. Visão Lógica](#:visã:lógica |  |<br>
-[6. Visão de Implementação](#:visã:d:implementação |  |
-[7. Tamanho e Desempenho](#:tamanh:desempenho |  |
-[8. Qualidade](#:qualidade |  |
-:
+[1. Introdução](#:introdução)<br>
+[2. Representação da Arquitetura](#:representaçã:d:arquitetura)<br>
+[3. Metas e Restrições de Arquitetura](#:meta:restriçõe:d:arquitetura)<br>
+[4. Visão de Casos de Uso](#:visã:d:caso:d:uso)<br>
+[5. Visão Lógica](#:visã:lógica)<br>
+[6. Tamanho e Desempenho](#:tamanh:desempenho)<br>
+[7. Qualidade](#:qualidade)<br>
+
 ## 1. Introdução
 
 ## 1.1   Finalidade
@@ -32,36 +32,35 @@ O presente documento limit:se a fornecer uma visão estrutural segundo a arquite
 O MTV separa o projeto estruturalmente em três partes:
 : Model: Template: View  
 
-![Arquitetura MVT](x |  |
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/image1.png" width=800></img>
 <center> <strong>Imagem 1: </strong> Diagrama do funcionamento do MTV </center>
-<center> Fonte: Fundamentos de Django: Mini curso gratuito </center>
 
 #### 2.1 Model
 
-<p align="justify">As models do MVC e do MTV possuem responsabilidades equivalentes. Cada classe da Model se compara a uma tabela do banco de dados, enquanto as instâncias dessas classes, representam os registros dessas tabelas. Para adicionar valores ao banco, é necessário apenas defin:los nas variáveis correspondentes. Nesta camada se encontram especificações a respeito dos dados (como validar, acessar, comportamentos e as relações entre os dados |  |.
+<p align="justify">As models do MVC e do MTV possuem responsabilidades equivalentes. Cada classe da Model se compara a uma tabela do banco de dados, enquanto as instâncias dessas classes, representam os registros dessas tabelas. Para adicionar valores ao banco, é necessário apenas defin:los nas variáveis correspondentes. Nesta camada se encontram especificações a respeito dos dados (como validar, acessar, comportamentos e as relações entre os dados).
 
 #### 2.2 View
 
-<p align="justify">Tendo como base a documentação do Django, a view descreve os dados que serão apresentados ao usuário. Não necessariamente a aparência dos dados, mas quais dados serão apresentados. A view descreve os dados que você (usuário |  | vê, não como você vê.
-Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno de chamada para uma URL em particular |  |, que descreve quais dados serão apresentados (despache/renderização dos displays |  |. Além de ser a camada que aplica as regras de negócios. Enfim, toda parte de controle.
+<p align="justify">Tendo como base a documentação do Django, a view descreve os dados que serão apresentados ao usuário. Não necessariamente a aparência dos dados, mas quais dados serão apresentados. A view descreve os dados que você (usuário) vê, não como você vê.
+Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno de chamada para uma URL em particular), que descreve quais dados serão apresentados (despache/renderização dos displays). Além de ser a camada que aplica as regras de negócios. Enfim, toda parte de controle.
 
 #### 2.3 Template
 
-<p align="justify">O template é um arquivo HTML mesclado com Django Template Language (Linguagem de Template do Django:  DTL |  |. Essa camada tem como função retornar para o usuário a interface visual do programa, que poderá conter também linguagens focadas na apresentação do site para o usuário (javascript, css e afins |  |.
+<p align="justify">O template é um arquivo HTML mesclado com Django Template Language (Linguagem de Template do Django:  DTL). Essa camada tem como função retornar para o usuário a interface visual do programa, que poderá conter também linguagens focadas na apresentação do site para o usuário (javascript, css e afins).
 
 ### 3. Metas e Restrições de Arquitetura
 
 ### Suportabilidade
-| suportado pelos principais navegadores web, tais como Mozilla Firefox, Google Chrome,Opera e Microsoft Edge, nas suas versões devidamente atualizadas.
+O sistema será suportado pelos principais navegadores web, tais como Mozilla Firefox, Google Chrome,Opera e Microsoft Edge, nas suas versões devidamente atualizadas.
 
 ### Usabilidade
-| e intuitiva do software será garantida por meio de testes feitos utilizando  protótipos de alta e baixa fidelidade.
+A usabilidade minimalista e intuitiva do software será garantida por meio de testes feitos utilizando protótipos de alta e baixa fidelidade.
 
 ### Ferramentas de Desenvolvimento
-| na aplicação é o Python (versão 3 |  | com a utilização do framework Django (versão  2.0.4 |  |.| o fron:end da aplicação a biblioteca React.js, de java script.| ambiente de desenvolvimento é utilizado a ferramenta Docker.
+A linguagem utilizada na aplicação é o Python (versão 3) com a utilização do framework Django (versão  2.0.4).<br> É utilizado para o fron-end da aplicação a biblioteca React.js, de java script.<br> Para o ambiente de desenvolvimento é utilizado a ferramenta Docker.
 
 ### Confiabilidade
-| assegurada pela cobertura de teste, mínima, de 90%.
+A confiabilidade é assegurada pela cobertura de teste, mínima, de 90%.
 
 ## 4. Visão de Casos de Uso
 
@@ -83,7 +82,7 @@ O visitante se caracteriza pelo individuo que não possui cadastro e somente tem
 
 ### 4.2   Diagrama de caso de uso
 
-<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images)/UseCase_Diagram2.png" width=800></img>
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/UseCase_Diagram2.png" width=800></img>
 
 | Caso de Uso | Descrição |
 |:----:|---------|
@@ -130,16 +129,14 @@ O visitante se caracteriza pelo individuo que não possui cadastro e somente tem
 
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-![Diagrama de Pacotes](x |  |
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/image2.jpg" width=800></img>
 <center><strong>Imagem 4: </strong> Diagrama de pacotes </center>
 
-### 6. Visão de Implementação
-
-### 7. Tamanho e Desempenho
+### 6. Tamanho e Desempenho
 
 <p align="justify">Por se tratar de uma plataforma web em que os objetivos principais são servir para a divulgação de projetos produzidos em universidades e que inicialmente não está prevista uma grande quantidade de acessos e nem processamento de um grande volume de dados, não será necessário ser muito exigente com relação ao hardware para a hospedagem da plataforma.
 Com relação ao acesso, a arquitetura foi escolhida de forma que o sistema tenha mecanismos de armazenamento, navegação, busca e modificação de publicações de projetos eficientes.
 
-### 8. Qualidade
+### 7. Qualidade
 
 <p align="justify">O uso da arquitetura MTV, que é necessária devido à utilização do framework Django, propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código mais compreensível e manutenível. Além de que é uma arquitetura com uma grande comunidade por trás dela tornando fácil a manutenção da aplicação, por ser algo bastante difundida e utilizada.
