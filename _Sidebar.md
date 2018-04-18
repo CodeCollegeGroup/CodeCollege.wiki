@@ -34,3 +34,6 @@
   * [ ] [NFR](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Nfr)
 ---
 
+**DevOps**
+  * [ ] [Folha de Estilo](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Folha-de-estilo)
+---
