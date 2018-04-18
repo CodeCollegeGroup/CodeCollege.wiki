@@ -54,7 +54,7 @@ Dessa forma, no Django, uma "view" é a  função de callback do Python (retorno
 O sistema será suportado pelos principais navegadores web, tais como Mozilla Firefox, Google Chrome,Opera e Microsoft Edge, nas suas versões devidamente atualizadas.
 
 ### Usabilidade
-A usabilidade minimalista e intuitiva do software será garantida por meio de testes feitos utilizando protótipos de alta e baixa fidelidade.
+A usabilidade do software será garantida por meio de testes feitos utilizando protótipos de alta e baixa fidelidade.
 
 ### Ferramentas de Desenvolvimento
 A linguagem utilizada na aplicação é o Python (versão 3) com a utilização do framework Django (versão  2.0.4).<br> É utilizado para o fron-end da aplicação a biblioteca React.js, de java script.<br> Para o ambiente de desenvolvimento é utilizado a ferramenta Docker.
