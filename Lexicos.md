@@ -26,3 +26,5 @@
 * [ ] [Logado](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logado)
 * [X] [Logar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Logar)
 * [X] [Cadastrar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Cadastrar)
+* [X] [Google+](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Google+)
+* [X] [Url](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Url)
