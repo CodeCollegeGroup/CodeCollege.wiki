@@ -29,3 +29,5 @@
 * [X] [Google+](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Google+)
 * [X] [Url](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Url)
 * [X] [Rede Social](https://github.com/CodeCollegeGroup/CodeCollege/wiki/RedeSocial)
+* [X] [Twitter]https://github.com/CodeCollegeGroup/CodeCollege/wiki/Twitter)
+* [X] [Facebook]https://github.com/CodeCollegeGroup/CodeCollege/wiki/Facebook)
