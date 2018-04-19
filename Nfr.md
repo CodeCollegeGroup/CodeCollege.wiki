@@ -20,4 +20,4 @@
 ### NFR02 - Segurança
 
 #### v 1.0
-![NFR02 - Segurança](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/NFR02_Segurancav1.0.jpg)
+![NFR02 - Segurança](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/NFR02_Segurancav1.1.jpg)
