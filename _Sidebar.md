@@ -27,6 +27,7 @@
   * [ ] [Plano de Gerenciamento de Qualidade](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Qualidade)
   * [ ] [Plano de Gerenciamento de Custos](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Custos)
   * [ ] [Plano de Gerenciamento de Prazo](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Prazos)
+  * [ ] [Plano de Gerenciamento de Configuração de Software](/CodeCollegeGroup/CodeCollege/wiki/Plano-de-Gerenciamento-de-Configuracao-de-Software)
 
 ---
 **Modelagem**
