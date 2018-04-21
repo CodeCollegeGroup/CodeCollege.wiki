@@ -5,7 +5,7 @@
 | 02/04/2018 | 0.1    | Organização das UCs 01 - 36 | Bruno Matias Casas |
 | 03/04/2018 | 0.2    | Especificação da UC08 a UC14 | Bruno Matias Casas |
 | 03/04/2018 | 0.3    | Especificação da UC01 a UC07 e a UC37 | Daniel Marques |
-| 21/04/2018 | 0.4    | Especificação da UC08 a UC14 | Bruno Matias Casas |
+| 21/04/2018 | 0.4    | link UC37 a UC40 | Bruno Matias Casas |
 
   * [X] [UC01 - Fazer Cadastro](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC01)
   * [X] [UC02 - Fazer login](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC02)
