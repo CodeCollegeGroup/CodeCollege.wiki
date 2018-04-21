@@ -41,3 +41,7 @@
   * [x] [UC34 - Moderar comentários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC34)
   * [x] [UC35 - Moderar projetos](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC35)
   * [X] [UC36 - Abrir projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC36)
+  * [X] [UC37 - Visualizar projetos denunciados](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC37)
+  * [X] [UC38 - Visualizar comentarios denunciados](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC38)
+  * [X] [UC39 - Visualizar usuários](https://github.com/CodeCollegeGroup/CodeCollege/wiki/UC39)
+
