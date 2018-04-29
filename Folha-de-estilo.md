@@ -70,3 +70,4 @@ Como o Frontend da aplicação está sendo feito utilizando a biblioteca ReactJS
 [Documentação do Pylint](https://pylint.readthedocs.io/en/latest/)<br/>
 [Documentação do Flake8](http://flake8.pycqa.org/en/latest/)<br/>
 [Documentação do Eslint](https://eslint.org/)
+[Documentação do Django](https://docs.djangoproject.com/en/2.0/internals/contributing/writing-code/coding-style/)
