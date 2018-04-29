@@ -3,19 +3,17 @@
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
 | **17/04/18** | João Robson e Vinicius Ferreira | 0  | Versão inicial do documento |
+| **29/04/18** | Ícaro Pires | 0  | Justificando melhor o uso das ferramentas do backend |
 
 # Folha de estilo
 
 ## Backend
 
-Para realizar a análise estática do códgio e de folha de estilo, estão sendo utilizadas as ferramentas Flake8 e Pylint. As configurações do Flake8 no projeto estão default e apenas as configurações de análise do pylint foram alteradas. Essas alterações são mostradas a seguir.
+Para realizar a análise estática do código e de folha de estilo, estão sendo utilizadas as ferramentas Flake8 e Pylint. O pylint usado para checagem de algumas boas práticas, como: formato dos nomes de classes, métodos, ordem dos imports, dentre outros. Mas como as checkagens de folha de estilo do pylint não são tão rigorosas com relação a regra pep8 utilizada em projetos em python, optamos também por utilizar a ferramenta flake8, que realmente segue a pep8 utilizando a ferramenta pycodestyle e também pode realizar mais algumas checagens. As configurações do Flake8 no projeto estão default e as configurações do pylint foram alteradas para se adaptarem a dinâmica do projeto e foram retiradas para evitar colisões de regras com o flake8.
 
 ## Configurações Pylint
 
-As configurações do pylint usado no projeto se encontram no arquivo .pylintrc e são as seguintes:
-
-* Erros desabilitados: missing-docstring, bad-continuation, indent-after-paren, indent-string, max-line-lengh, max-module-lines, too-few-public-methods, too-many-ancestors, no-member;
-* Número máximo de retornos em um método: 2
+Algumas das configurações do pylint foram alteradas para se adaptarem a dinâmica do projeto e outras foram retiradas para evitar colisões de regras com o flake8, as alterações com relação as regras padrões do pylint podem ser conferidas no arquivo de configuração .pylintrc, na pasta do projeto. Por último, algumas configurações tiveram que ser alteradas para se adaptar ao framework, como por exemplo o uso do módulo pylint-django e a retirada do limite máximo na hierarquia de heranças, regra que já viria quebrada apenas pelo uso do framework.
 
 ## Frontend
 
