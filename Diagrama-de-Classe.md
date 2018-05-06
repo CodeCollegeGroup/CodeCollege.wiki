@@ -10,7 +10,7 @@
 | **06/05/18** | Ícaro Pires   | 0.5  | Reescrita do esquema de hierarquias, adicionado Composite e várias correções.  |
 | **06/05/18** | Ícaro Pires   | 0.6  | Algumas correções e adição do State para denúncia.  |
 
-## Diagrama de Classe - Versão 0.6
+## Diagrama de Classes - Versão 0.6
 
 ![Versão 0.6](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.6.png)
 
