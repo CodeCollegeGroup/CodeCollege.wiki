@@ -2,7 +2,7 @@
 
 | Data | Responsável | Versão | Mudança realizada |
 |:----:| ----------- |:------:| ----------------- |
-| **0/05/18** | Francisco Wallacy e Daniel Marques | 0.1  | Modelo SD geral e SR |
+| **06/05/18** | Francisco Wallacy e Daniel Marques | 0.1  | Modelo SD geral e SR |
 
 
 # I Star
