@@ -9,12 +9,14 @@
 | **15/04/18** | Iasmin Mendes | 0.4  | Nomeação das Relações e adição das classes abstratas Denúncia e Avaliação.  |
 | **06/05/18** | Ícaro Pires   | 0.5  | Reescrita do esquema de hierarquias, adicionado Composite e várias correções.  |
 | **06/05/18** | Ícaro Pires   | 0.6  | Algumas correções e adição do State para denúncia.  |
+| **08/05/18** | Bruno Matias Casas  | 0.7  |  adicionando decorator de comentário  |
 
-## Diagrama de Classes - Versão 0.6
 
-![Versão 0.6](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.6.png)
+## Diagrama de Classes - Versão 0.7
 
-[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.6.png)
+![Versão 0.7](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramadeClasse-0.7.jpg)
+
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramadeClasse-0.7.jpg)
 
 ### Versões Anteriores
 
@@ -24,3 +26,4 @@
 * [Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
 * [Versão 0.4](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.4.jpg)
 * [Versão 0.5](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.5.jpg)
+* [Versão 0.6](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.6.jpg)
