@@ -11,6 +11,7 @@
 * [X] [Projeto](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Projeto)
 * [X] [Repositório](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Repositorio)
 * [X] [Usuário](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Usuario)
+* [X] [Administrador]()
 * [X] [Visitante](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Visitante)
 * [X] [Avatar](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Avatar)
 * [X] [Uploud](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Uploud)
