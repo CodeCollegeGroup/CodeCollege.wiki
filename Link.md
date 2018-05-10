@@ -10,7 +10,7 @@
 
 | Nome: | Link |
 |:-----:| ------ |
-| **Noção:** |Elemento utilizado em páginas da web cujo objetivo é fornecer um meio de acesso a recursos que se encontram em locais diferentes, tal como uma outra página.|
+| **Noção:** |No contexto do sistema, link se refere a um endereço em formato _url_, com o qual outros usuários podem realizar o acesso a um determinado projeto. |
 | **Classificação:** | Objeto |
-| **Impacto(s):** |O usuário deseja compartilhar seu projeto por um link.|
-| **Sinônimo(s):** | Referência, Âncora |
+| **Impacto(s):** |O usuário deseja compartilhar seu projeto por um link. <br> O usuário acessou um projeto por meio de um link|
+| **Sinônimo(s):** | Referência, url |
