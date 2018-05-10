@@ -32,3 +32,4 @@
 * [X] [Twitter](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Twitter)
 * [X] [Facebook](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Facebook)
 * [X] [E-mail](https://github.com/CodeCollegeGroup/CodeCollege/wiki/E-mail)
+* [X] [Denúncia](https://github.com/CodeCollegeGroup/CodeCollege/wiki/denuncia)
