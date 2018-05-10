@@ -8,7 +8,7 @@
 
 ---
 
-| Nome: | Deploy |
+| Nome: | Usuário |
 |:-----:| ------ |
 | **Noção:** | Asbtração utilizada para representar o agente que fará uso do sistema|
 | **Classificação:** | Sujeito |
