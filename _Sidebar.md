@@ -18,6 +18,7 @@
 **Elicitação de Requisitos**
   * [ ] [Brainstorming](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Elicita%C3%A7%C3%A3o)
   * [ ] [5W2H](https://github.com/CodeCollegeGroup/CodeCollege/wiki/5w2h)
+  * [ ] [Backlog](https://docs.google.com/spreadsheets/d/1v9JuBzwfHrWThUqnSOymmWIN31v3iktAQb4m5yg4THc/edit#gid=0)
 
 ---
 
