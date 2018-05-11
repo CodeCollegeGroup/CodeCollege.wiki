@@ -10,9 +10,10 @@
 | **06/05/18** | Ícaro Pires   | 0.5  | Reescrita do esquema de hierarquias, adicionado Composite e várias correções.  |
 | **06/05/18** | Ícaro Pires   | 0.6  | Algumas correções e adição do State para denúncia.  |
 | **08/05/18** | Bruno Matias Casas  | 0.7  |  adicionando decorator de comentário  |
+| **08/05/18** | Daniel Marques e Bruno Matias Casas  | 0.8  |  adicionando facade em perfil  |
 
 
-## Diagrama de Classes - Versão 0.7
+## Diagrama de Classes - Versão 0.8
 
 ![Versão 0.8](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramadeClasse-0.8.jpg)
 
