@@ -11,21 +11,23 @@
 | **06/05/18** | Ícaro Pires   | 0.6  | Algumas correções e adição do State para denúncia.  |
 | **08/05/18** | Bruno Matias Casas  | 0.7  |  adicionando decorator de comentário  |
 | **10/05/18** | Daniel Marques e Bruno Matias Casas  | 0.8  |  adicionando facade em perfil  |
+| **11/05/18** | Bruno Matias Casas e Carlos Aragon  | 0.9  |  aplicação de singleton  |
 
 
-## Diagrama de Classes - Versão 0.8
+## Diagrama de Classes - Versão 0.9
 
-![Versão 0.8](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramadeClasse-0.8.jpg)
+![Versão 0.9](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.9.png)
 
-[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramadeClasse-0.8.jpg)
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.9.png)
 
 ### Versões Anteriores
 
 * [Versão 0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.jpg)
 * [Versão 0.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.1.jpg)
 * [Versão 0.2](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.2.png)
-* [Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.jpg)
-* [Versão 0.4](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.4.jpg)
-* [Versão 0.5](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.5.jpg)
-* [Versão 0.6](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.6.jpg)
+* [Versão 0.3](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.3.png)
+* [Versão 0.4](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.4.png)
+* [Versão 0.5](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.5.png)
+* [Versão 0.6](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.6.png)
 * [Versão 0.7](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.7.jpg)
+* [Versão 0.8](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.8.jpg)
