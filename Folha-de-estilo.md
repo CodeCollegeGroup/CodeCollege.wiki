@@ -53,7 +53,7 @@ class Model(models.Model):
         default=A
     )
 
-    Class Meta:
+    class Meta:
         abstract=True
 ```
 
