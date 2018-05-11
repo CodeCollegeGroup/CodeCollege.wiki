@@ -39,7 +39,7 @@
   * [ ] [Diagrama de Classe](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-Classe)
   * [ ] [Diagrama de Pacotes](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Diagrama-de-pacotes)
   * [ ] [NFR](https://github.com/CodeCollegeGroup/CodeCollege/wiki/Nfr)
-  * [ ] [I Star](https://github.com/CodeCollegeGroup/CodeCollege/wiki/I-Star)
+  * [ ] [I *](https://github.com/CodeCollegeGroup/CodeCollege/wiki/I-Star)
 ---
 
 **Protótipos**
