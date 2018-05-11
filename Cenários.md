@@ -3,6 +3,7 @@
 |    Data    | Versão | Descrição | Autor |
 |:----------:|:------:|:---------:|:-----:|
 | 17/04/2018 | 1.0    | V.1 | Bruno Matias Casas |
+|10/05/2018| 1.2 | Adicionando cenários adicionais|Francisco Wallacy Coutinho Braz|
 
 * [X] [CN01 - Logar no CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN01)
 * [X] [CN02 - Deslogar do CodeCollege](https://github.com/CodeCollegeGroup/CodeCollege/wiki/CN02)
