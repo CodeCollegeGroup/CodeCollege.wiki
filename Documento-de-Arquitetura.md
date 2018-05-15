@@ -5,6 +5,7 @@
 |    Data    | Versão | Descrição | Autor |
 |:----------:|:------:|:---------:|:-----:|
 | 16/04/2018 | 1.0    |  V.1 | Bruno Matias Casas, Carlos Aragon |
+| 14/05/2018 | 1.1    |  Adicionado diagrama de classe e pacotes | Vinicius Ferreira |
 <br>
 
 [1. Introdução](#:introdução)<br>
@@ -12,8 +13,9 @@
 [3. Metas e Restrições de Arquitetura](#:meta:restriçõe:d:arquitetura)<br>
 [4. Visão de Casos de Uso](#:visã:d:caso:d:uso)<br>
 [5. Visão Lógica](#:visã:lógica)<br>
-[6. Tamanho e Desempenho](#:tamanh:desempenho)<br>
-[7. Qualidade](#:qualidade)<br>
+[6. Visão de Implementação](#:visã:d:implementação)<br>
+[7. Tamanho e Desempenho](#:tamanh:desempenho)<br>
+[8. Qualidade](#:qualidade)<br>
 
 ## 1. Introdução
 
@@ -130,13 +132,24 @@ O visitante se caracteriza pelo individuo que não possui cadastro e somente tem
 #### 5.2 Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 <img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/image2.jpg" ></img>
-<center><strong>Imagem 4: </strong> Diagrama de pacotes </center>
+<center><strong>Imagem 4: </strong> Arquitetura MVT do Django </center>
 
-### 6. Tamanho e Desempenho
+
+### 6. Visão de Implementação
+
+#### 6.1 Diagrama de Pacotes (V0)
+
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/package_diagram.jpg" />
+
+#### 6.2 Diagrama de Classe (V1.1)
+
+<img src="https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.png" />
+
+### 7. Tamanho e Desempenho
 
 <p align="justify">Por se tratar de uma plataforma web em que os objetivos principais são servir para a divulgação de projetos produzidos em universidades e que inicialmente não está prevista uma grande quantidade de acessos e nem processamento de um grande volume de dados, não será necessário ser muito exigente com relação ao hardware para a hospedagem da plataforma.
 Com relação ao acesso, a arquitetura foi escolhida de forma que o sistema tenha mecanismos de armazenamento, navegação, busca e modificação de publicações de projetos eficientes.
 
-### 7. Qualidade
+### 8. Qualidade
 
 <p align="justify">O uso da arquitetura MTV, que é necessária devido à utilização do framework Django, propõe uma maneira de organização das camadas da aplicação que as tornam mais independentes e torna o código mais compreensível e manutenível. Além de que é uma arquitetura com uma grande comunidade por trás dela tornando fácil a manutenção da aplicação, por ser algo bastante difundida e utilizada.
