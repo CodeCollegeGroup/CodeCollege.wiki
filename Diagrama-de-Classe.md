@@ -13,7 +13,7 @@
 | **10/05/18** | Daniel Marques e Bruno Matias Casas  | 0.8  |  adicionando facade em perfil  |
 | **11/05/18** | Bruno Matias Casas e Carlos Aragon  | 0.9  |  aplicação de singleton  |
 | **13/05/18** | Vinicius Ferreira e Ícaro Pires  | 1.0  |  correção de erros de notação  |
-| **14/05/18** | Bruno Matias  | 1.1  | alteração do nome da função 'componentes' no decorator do comentario  |
+| **14/05/18** | Daniel Marques e Bruno Matias  | 1.1  | alteração do nome da função 'componentes' no decorator do comentario  |
 
 ## Diagrama de Classes - Versão 1.1
 
