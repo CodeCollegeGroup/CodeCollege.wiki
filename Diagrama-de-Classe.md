@@ -13,13 +13,14 @@
 | **10/05/18** | Daniel Marques e Bruno Matias Casas  | 0.8  |  adicionando facade em perfil  |
 | **11/05/18** | Bruno Matias Casas e Carlos Aragon  | 0.9  |  aplicação de singleton  |
 | **13/05/18** | Vinicius Ferreira e Ícaro Pires  | 1.0  |  correção de erros de notação  |
+| **13/05/18** | Bruno Matias  | 1.1  | alteração do nome da função 'componentes' no decorator do comentario  |
 
 
-## Diagrama de Classes - Versão 1.0
+## Diagrama de Classes - Versão 1.1
 
-![Versão 1.0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.0.png)
+![Versão 1.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.png)
 
-[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.0.png)
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.png)
 
 ### Versões Anteriores
 
@@ -33,3 +34,4 @@
 * [Versão 0.7](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.7.jpg)
 * [Versão 0.8](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.8.jpg)
 * [Versão 0.9](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-0.9.png)
+* [Versão 1.0](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.0.png)
