@@ -15,12 +15,11 @@
 | **13/05/18** | Vinicius Ferreira e Ícaro Pires  | 1.0  |  correção de erros de notação  |
 | **13/05/18** | Bruno Matias  | 1.1  | alteração do nome da função 'componentes' no decorator do comentario  |
 
-
 ## Diagrama de Classes - Versão 1.1
 
-![Versão 1.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.png)
+![Versão 1.1](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.jpg)
 
-[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.png)
+[Ampliar Imagem](https://github.com/CodeCollegeGroup/CodeCollege/wiki/images/DiagramaDeClasse-1.1.jpg)
 
 ### Versões Anteriores
 
